@@ -32,9 +32,9 @@ __See the project on Github:__
 
 https://github.com/LiaTemplates/PeriodicTable
 
-Just include the macro in your `import` statement and call `@PeriodicTable` or `@PeriodicTablewithStyle()`
+Just include the macro in your `import` statement and call `@PeriodicTable` or `@PeriodicTable.withStyle(css)`
 
-`import: https://github.com/LiaTemplates/PeriodicTable/blob/main/README.md`
+`import: https://raw.githubusercontent.com/LiaTemplates/PeriodicTable/main/README.md`
 
 ```
 @PeriodicTable
